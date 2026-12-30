@@ -4,17 +4,17 @@ A classic, responsive collection of browser-based developer utilities. No AI fea
 
 ## Current tools
 
-The site currently includes **56 tools**:
+The site currently includes **63 tools**:
 
 - **Code:** JSON formatter/minifier, regex tester and escaper, XML text escaper, SQL string escaper
 - **Text:** text counter, case converters, slug generator, reverser, duplicate-line remover, line sorter, line numberer, word-frequency counter
-- **Encoding:** Base64, URL, HTML entity encoder/decoder, JSON string escaper
-- **Data:** CSV to JSON, JSON to CSV
+- **Encoding:** Base64, URL, HTML entity encoder/decoder, JSON string escaper and JSON escape/unescape
+- **Data:** CSV to JSON, JSON to CSV, XML validation/formatting, XML to JSON, JSON key sorting/diff, TSV to JSON and JSON array splitting/merging
 - **Web:** query-string parser and builder
 - **Generators:** UUID v4 generator
 - **Converters:** HEX/RGB/HSL color converter, temperature converter, bytes converter
 - **Security:** SHA-1, SHA-256, SHA-384 and SHA-512 hash generator
-- **Validation:** email syntax, URL, IPv4, UUID, Luhn checksum, ISBN, MAC address, SemVer and port checks
+- **Validation:** email syntax, URL, IPv4, UUID, Luhn checksum, ISBN, MAC address, SemVer, port, CSV structure and basic JSON Schema checks
 - **Date & Time:** Unix timestamp converter and leap-year checker
 - **HTML tools:** tag counter, link extractor, image extractor, heading outline and HTML-to-text
 - **CSS tools:** color extractor, selector counter, declaration counter and custom-property extractor
