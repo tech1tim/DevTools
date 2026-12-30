@@ -186,7 +186,7 @@ tools.push(
 
 );
 
-const categories=['All tools','Favorites','Code','Text','Encoding','Generators','Converters','Security','Validation','Data','Web','Date & Time'];
+const categories=['All tools','Favorites','Code','Text','Encoding','Generators','Converters','Security','Validation','Data','Web','HTML','CSS','Date & Time'];
 let activeCategory='All tools',activeTool=null,lastOutput='';
 const $=id=>document.getElementById(id);
 function renderNav(){ $('nav').innerHTML=categories.map(c=>'<div class="navtitle" '+(c==='All tools'?'hidden':'')+'></div><button class="navitem '+(activeCategory===c?'active':'')+'" data-cat="'+c+'">'+c+'<span class="count">'+(c==='All tools'?tools.length:c==='Favorites'?favorites().length:tools.filter(t=>t.cat===c).length)+'</span></button>').join('');$('nav').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeCategory=b.dataset.cat;activeTool=null;showHome();render()})}
