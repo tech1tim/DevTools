@@ -1,34 +1,42 @@
 # DevTools
 
-A practical collection of browser-based utilities for developers. The interface uses a classic, responsive layout and contains no AI features.
+A classic, responsive collection of browser-based developer utilities. No AI features, account requirement, or backend processing.
 
-## Included tools
+## Current tools
 
-- **Code:** JSON formatter, JSON minifier, regular expression tester
-- **Text:** text counter, case converter
-- **Encoding:** Base64 encoder/decoder, URL encoder/decoder
+The site currently includes **42 tools**:
+
+- **Code:** JSON formatter/minifier, regex tester and escaper, XML text escaper, SQL string escaper
+- **Text:** text counter, case converters, slug generator, reverser, duplicate-line remover, line sorter, line numberer, word-frequency counter
+- **Encoding:** Base64, URL, HTML entity encoder/decoder, JSON string escaper
+- **Data:** CSV to JSON, JSON to CSV
+- **Web:** query-string parser and builder
 - **Generators:** UUID v4 generator
-- **Converters:** HEX to RGB/HSL color converter, Unix timestamp converter
+- **Converters:** HEX/RGB/HSL color converter, temperature converter, bytes converter
 - **Security:** SHA-1, SHA-256, SHA-384 and SHA-512 hash generator
+- **Validation:** email syntax, URL, IPv4, UUID, Luhn checksum, ISBN, MAC address, SemVer and port checks
+- **Date & Time:** Unix timestamp converter and leap-year checker
+
+All listed tools execute in the browser. Validators check syntax or checksums only where applicable; they do not verify remote services, accounts, or real-world ownership.
 
 ## Run locally
 
 No build step or package installation is required.
 
 1. Clone this repository.
-2. Open `index.html` in a modern browser, or serve the folder with any static HTTP server.
-3. For browser APIs such as Web Crypto and clipboard, use localhost or HTTPS.
+2. Open `index.html` in a modern browser, or serve the folder with a static HTTP server.
+3. Use localhost or HTTPS for browser APIs such as Web Crypto and clipboard.
 
 ## Deploy with GitHub Pages
 
 1. Open **Settings → Pages** in this repository.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
 3. Select the `main` branch and `/(root)`, then save.
-4. GitHub Pages will publish the site after deployment completes.
+4. Wait for GitHub Pages to finish publishing.
 
 ## Privacy
 
-Tools run in your browser. The site does not send entered text or code to a backend and does not require an account. Favorites and theme preference are stored locally in your browser.
+Tool inputs are processed locally in the browser. Favorites and theme preference are stored in local browser storage.
 
 ## License
 
