@@ -17,6 +17,10 @@ The site currently includes **159 tools**:
 
 The collection also includes tools for SVG, DevOps, JavaScript, Docker, GitHub Actions, HTTP configuration and CSS layout generation. All 159 tools run in the browser.
 
+## Reliability and safety
+
+Tool names, descriptions, field labels, default values and option values are HTML-escaped before being rendered into the interface. Tool results and runtime error messages are displayed as text rather than interpreted as HTML. This reduces the risk of markup injection through tool metadata or generated output. It does not replace security review of individual tool algorithms.
+
 ## Important limitations
 
 Some tools intentionally implement a limited subset rather than a complete standards-compliant parser. The CSV column extractor supports simple comma-separated rows and does not handle quoted commas. The HTML formatter is a basic indentation helper, not a standards-aware formatter. The CSS prefix helper covers only a small set of legacy properties; review generated declarations and check current browser support. The Markdown TOC generator uses a simple heading slug algorithm, which may differ from some Markdown renderers. The JSON path tool supports simple dot paths and numeric array indexes, not the full JSONPath standard. The JSON diff tool reports value changes and is not a visual merge tool. The regex extractor uses the browser's JavaScript regular-expression engine. The URL query encoder/decoder processes query-string components, not complete URLs. The HTTP header builder formats text only and does not send requests. The Conventional Commit helper generates a message; it does not create a Git commit.
